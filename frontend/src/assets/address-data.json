@@ -1,0 +1,10 @@
+{
+  "Hà Nội": {
+    "Ba Đình": ["Phúc Xá", "Trúc Bạch", "Vĩnh Phúc"],
+    "Cầu Giấy": ["Dịch Vọng", "Nghĩa Đô", "Quan Hoa"]
+  },
+  "TP Hồ Chí Minh": {
+    "Quận 1": ["Bến Nghé", "Bến Thành", "Đa Kao"],
+    "Quận 3": ["Phường 1", "Phường 2", "Phường 3"]
+  }
+}
